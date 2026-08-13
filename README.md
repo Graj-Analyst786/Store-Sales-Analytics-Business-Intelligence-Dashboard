@@ -1,4 +1,4 @@
-Store-Sales-Analytics-Business-Intelligence-Dashboard
+SuperStore-Sales-Analytics-Business-Intelligence-Dashboard
 Developed an interactive Power BI Sales Analytics Dashboard for Madhav Store to monitor and analyze sales and profitability across India.  The project applies time-series analysis, KPI tracking, regional analysis, customer segmentation, payment-mode analysis, and product performance analysis to convert raw sales data into actionable busin-insights.
 
 Madhav-Store-Sales-Analytics-Business-Intelligence-Dashboard
